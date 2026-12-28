@@ -2,22 +2,22 @@
 class Rack < Formula
   desc "Package manager and build tool for the Rattle language"
   homepage "https://rattlerack.com"
-  version "0.300.9404"
+  version "0.325.9942"
   license all_of: ["Apache-2.0", "BSD-3-Clause"]
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :golden_gate
-    url "https://release.rattlerack.com/rack/release/0.300.9404/rack-0.300.9404-darwin-arm64.tar.gz"
-    sha256 "8e0ee2e40aa160a7f4406d5814a685b6af2af9f17dfea3d07f73f6cea1570299"
+    url "https://release.rattlerack.com/rack/release/0.325.9942/rack-0.325.9942-darwin-arm64.tar.gz"
+    sha256 "12b0843fc7a7bc4497cabea039ebde8b617a2ea3700f1fc4de88b35d97b6cd27"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      odie "rack 0.300.9404 is not built for Linux on arm64"
+      odie "rack 0.325.9942 is not built for Linux on arm64"
     else
-      url "https://release.rattlerack.com/rack/release/0.300.9404/rack-0.300.9404-linux-x86_64.tar.gz"
-      sha256 "68b7e32ae7a487b748cf295cb4ec6b79a30b6ed60d9a0c83e39b9dae63284081"
+      url "https://release.rattlerack.com/rack/release/0.325.9942/rack-0.325.9942-linux-x86_64.tar.gz"
+      sha256 "36fdc6aae13cec0f6a7cbd1c2e992d40f751e75890d834f0cd1f8c9df43c1845"
     end
   end
 
